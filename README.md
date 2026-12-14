@@ -1,6 +1,10 @@
 # token-radar-01
 
-A token-launch radar for the make.fun token-radar-01 competition: it reads a
+[![token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/haoyu8717-ship-it/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/haoyu8717-ship-it/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01)
+
+Built for the [token-radar-01 bounty on make.fun](https://make.fun/bounty/token-radar-01).
 sealed DefiLlama snapshot, ranks pre-token protocols by implied circulating
 market cap, and ships a dashboard with a farm plan per protocol.
 
